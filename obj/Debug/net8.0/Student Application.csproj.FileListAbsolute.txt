@@ -1,0 +1,23 @@
+C:\Users\Latit\source\repos\Student Application\bin\Debug\net8.0\Student Application.exe
+C:\Users\Latit\source\repos\Student Application\bin\Debug\net8.0\Student Application.deps.json
+C:\Users\Latit\source\repos\Student Application\bin\Debug\net8.0\Student Application.runtimeconfig.json
+C:\Users\Latit\source\repos\Student Application\bin\Debug\net8.0\Student Application.dll
+C:\Users\Latit\source\repos\Student Application\bin\Debug\net8.0\Student Application.pdb
+C:\Users\Latit\source\repos\Student Application\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Users\Latit\source\repos\Student Application\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Users\Latit\source\repos\Student Application\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Users\Latit\source\repos\Student Application\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Users\Latit\source\repos\Student Application\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Latit\source\repos\Student Application\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Latit\source\repos\Student Application\obj\Debug\net8.0\Student Application.csproj.AssemblyReference.cache
+C:\Users\Latit\source\repos\Student Application\obj\Debug\net8.0\Student Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Latit\source\repos\Student Application\obj\Debug\net8.0\Student Application.AssemblyInfoInputs.cache
+C:\Users\Latit\source\repos\Student Application\obj\Debug\net8.0\Student Application.AssemblyInfo.cs
+C:\Users\Latit\source\repos\Student Application\obj\Debug\net8.0\Student Application.csproj.CoreCompileInputs.cache
+C:\Users\Latit\source\repos\Student Application\obj\Debug\net8.0\Student Application.sourcelink.json
+C:\Users\Latit\source\repos\Student Application\obj\Debug\net8.0\Student .F2F7DBE4.Up2Date
+C:\Users\Latit\source\repos\Student Application\obj\Debug\net8.0\Student Application.dll
+C:\Users\Latit\source\repos\Student Application\obj\Debug\net8.0\refint\Student Application.dll
+C:\Users\Latit\source\repos\Student Application\obj\Debug\net8.0\Student Application.pdb
+C:\Users\Latit\source\repos\Student Application\obj\Debug\net8.0\Student Application.genruntimeconfig.cache
+C:\Users\Latit\source\repos\Student Application\obj\Debug\net8.0\ref\Student Application.dll
